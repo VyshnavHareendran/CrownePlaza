@@ -1,0 +1,78 @@
+*{
+    font-family:"Playfair Display", serif;
+    padding: 0px;
+    margin: 0px;
+}
+
+.navbar{
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #F5F2EC;
+}
+
+.brand{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.brandImg{
+    height: 50px;
+    width: 50px;
+}
+
+.brandHead{
+    font-size: 20px;
+    transition: 0.5s;
+}
+.brandHead:hover{
+    transform: translateX(3px);
+}
+
+.brandSubHead{
+    font-size: 12px;
+}
+
+.navLinks{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;   
+}
+
+.links{
+    transition: 0.5s;
+    cursor: pointer;
+}
+.links:hover{
+    transform: scale(0.9);
+}
+
+.link{
+    gap: 20px;
+    text-decoration: none;
+    font-weight: bolder;
+    color: black;
+    transition: 2s;
+}
+.link:hover{        
+    transform: scale(0.9);
+    color: #142C3C;
+}
+
+.navBtn{
+    font-size: 12px;
+    padding: 5px 10px;
+    background-color: #B99A61;
+    border: rgb(0, 0, 0);
+    color: white;
+    border-radius: 20px;
+    transition: 1s;
+}
+.navBtn:hover{
+    background-color: #142C3C;
+    transform: scale(0.95);
+}
